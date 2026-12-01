@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#061b49">
+  <title>Mi Promo 2026 · GENIAL</title>
+  <link rel="stylesheet" href="assets/css/presentacion.css">
+  <link rel="preload" href="assets/imagenes/caja/figuras-mi-promo.jpg" as="image">
+  <link rel="preload" href="assets/imagenes/caja/fondo-graduacion-azul.png" as="image">
+</head>
+<body>
+  <main class="page" id="page">
+    <h1 class="sr">Mi Promo 2026 · GENIAL</h1>
+    <div class="stage" id="stage">
+      <div class="floor-shadow" aria-hidden="true"></div>
+      <div class="rig" id="rig">
+        <div class="tilt" id="tilt">
+          <div class="spin" id="spin" aria-hidden="true">
+            <div class="part box-body" id="box-body"></div>
+            <div class="part figures" id="figures"></div>
+            <div class="part invitation" id="invitation"></div>
+            <div class="part cover" id="cover"></div>
+          </div>
+        </div>
+      </div>
+      <button class="box-hit" id="box-hit" aria-label="Abrir la caja de Mi Promo 2026" aria-describedby="status" disabled></button>
+    </div>
+    <div class="controls">
+      <p class="hint" id="status" role="status">Preparando tu invitación…</p>
+      <button class="open-button" id="open" disabled>ABRIR PERGAMINO</button>
+    </div>
+  </main>
+  <section id="reading" role="region" aria-label="Invitación de promoción GENIAL" tabindex="-1" hidden>
+    <div class="invitation-paper">
+      <iframe id="invitation-frame" title="Invitación de promoción GENIAL" src="pergamino.html"></iframe>
+    </div>
+  </section>
+  <audio id="invitation-music" preload="metadata" loop>
+    <source src="assets/audio/musica-invitacion.mp4" type="audio/mp4">
+  </audio>
+  <noscript><p class="noscript">Activa JavaScript para ver la caja. <a href="pergamino.html">Ver invitación</a></p></noscript>
+  <script src="assets/js/invitacion.js" defer></script>
+</body>
+</html>

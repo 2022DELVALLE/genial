@@ -1,0 +1,8 @@
+# Copias de seguridad locales; no forman parte de la publicación.
+/respaldos/
+
+# Archivos temporales del sistema y del editor.
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
