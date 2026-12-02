@@ -24,6 +24,9 @@ function embedResources(html, directory) {
   return html
     .replace(/<link\b[^>]*rel="preload"[^>]*>\s*/g, '')
     .replace(/<link\b[^>]*rel="stylesheet"[^>]*href="([^"]+)"[^>]*>/g, (_, url) => `<style>\n${embedCss(path.resolve(directory, url))}\n</style>`)
+    // Al incrustar un script se pierde «defer»: esperar al DOM también sin servidor.
+    .replace(/<script src="([^"]+)" defer><\/script>/g, (_, url) => `<script>\ndocument.addEventListener('DOMContentLoaded', () => {\n${fs.readFileSync(path.resolve(directory, url), 'utf8')}\n}, { once: true });\n</script>`)
+    .replace(/(<a\b[^>]*href=")([^"]+)("[^>]*download)/g, (_, before, url, after) => `${before}${dataUrl(path.resolve(directory, url))}${after}`)
     .replace(/(<(?:img|source)\b[^>]*\bsrc=")([^"]+)(")/g, (_, before, url, after) => `${before}${dataUrl(path.resolve(directory, url))}${after}`);
 }
 

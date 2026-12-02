@@ -6,11 +6,59 @@
   <meta name="theme-color" content="#061b49">
   <title>GENIAL · Invitación de promoción</title>
   <link rel="stylesheet" href="assets/css/pergamino.css">
+  <script src="assets/js/pergamino.js" defer></script>
 </head>
 <body>
-  <main class="invitacion" aria-label="Invitación de promoción GENIAL">
+  <main class="invitacion" data-slide aria-label="Invitación de promoción GENIAL">
     <img class="capa fondo" src="assets/imagenes/pergamino/fondo-festivo-movil.png" alt="Fondo festivo azul con birrete, banderines y lazos">
     <img class="capa volante" src="assets/imagenes/pergamino/volante-promocion.png" alt="Promoción GENIAL. Profesora Elvia Alvarez De La Cruz y directora Marivel Jorge Mancilla. Ceremonia de promoción: miércoles 9 de diciembre de 2026, 7:00 p. m., Local Hollywood.">
   </main>
+  <section class="foto" data-slide aria-label="Foto de la promoción" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/imagenes/pergamino/foto-promocion.png" alt="Foto de los estudiantes de la promoción y sus profesoras en un marco festivo azul y blanco." data-download="Foto-promocion-GENIAL.png">
+  </section>
+  <section class="foto foto-estudiante" data-slide aria-label="Ángela" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/estudiantes/1 angela.png" alt="Retrato de Ángela, promoción GENIAL." data-download="1 angela.png">
+  </section>
+  <section class="foto foto-estudiante" data-slide aria-label="Kiara" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/estudiantes/2 kiara.png" alt="Retrato de Kiara, promoción GENIAL." data-download="2 kiara.png">
+  </section>
+  <section class="foto foto-estudiante" data-slide aria-label="Melody" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/estudiantes/3 melody.png" alt="Retrato de Melody, promoción GENIAL." data-download="3 melody.png">
+  </section>
+  <section class="foto foto-estudiante" data-slide aria-label="Cristopher" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/estudiantes/4 Cristopher.png" alt="Retrato de Cristopher, promoción GENIAL." data-download="4 Cristopher.png">
+  </section>
+  <section class="foto foto-estudiante" data-slide aria-label="Aron" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/estudiantes/5 Aron.png" alt="Retrato de Aron, promoción GENIAL." data-download="5 Aron.png">
+  </section>
+  <section class="foto foto-estudiante" data-slide aria-label="Yeico" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/estudiantes/6 Yeico.png" alt="Retrato de Yeico, promoción GENIAL." data-download="6 Yeico.png">
+  </section>
+  <section class="foto foto-estudiante" data-slide aria-label="Milet" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/estudiantes/7 Milet.png" alt="Retrato de Milet, promoción GENIAL." data-download="7 Milet.png">
+  </section>
+  <section class="foto foto-estudiante" data-slide aria-label="Luciana" hidden>
+    <img class="foto-fondo" alt="" aria-hidden="true">
+    <img class="foto-principal" src="assets/estudiantes/8 Luciana.png" alt="Retrato de Luciana, promoción GENIAL." data-download="8 Luciana.png">
+  </section>
+  <nav class="foto-controles" aria-label="Controles de la invitación" hidden>
+    <button id="regresar" type="button" aria-label="Imagen anterior" title="Imagen anterior">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+    </button>
+    <button id="pasar" type="button" aria-label="Imagen siguiente" title="Imagen siguiente">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+    </button>
+    <a id="descargar" href="assets/imagenes/pergamino/volante-promocion.png" download="Invitacion-GENIAL.png" aria-label="Descargar imagen actual" title="Descargar imagen actual">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4"/></svg>
+    </a>
+  </nav>
 </body>
 </html>

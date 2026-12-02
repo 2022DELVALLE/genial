@@ -154,6 +154,7 @@ function showInvitation() {
   page.inert = true;
   document.body.classList.add('reading-open');
   reading.focus({ preventScroll: true });
+  document.querySelector('#invitation-frame').contentWindow.postMessage('genial:show-reader', '*');
 }
 
 function openBox() {
@@ -224,3 +225,9 @@ window.addEventListener('pageshow', event => {
   if (phase === 'opening') showInvitation();
 });
 startPresentation();
+window.addEventListener('message', event => {
+  const frame = document.querySelector('#invitation-frame');
+  if (event.source === frame.contentWindow && event.data === 'genial:reader-ready' && phase === 'reading') {
+    frame.contentWindow.postMessage('genial:show-reader', '*');
+  }
+});

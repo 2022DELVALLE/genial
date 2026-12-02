@@ -22,11 +22,13 @@ Al importar el repositorio `3dinvitacion`, usa su raíz como Root Directory. Si 
 - Una vuelta de presentación de 8 segundos. Puedes tocar la caja durante el giro o usar el botón y el teclado.
 - La apertura eleva el frente, baja los muñecos y presenta la imagen completa de GENIAL.
 - A los 2,4 segundos del clic aparece el pergamino. La música continúa y comienza desde el segundo 3 del audio.
+- Cinco segundos después de mostrar el pergamino aparece la foto completa de la promoción; después se muestran las ocho imágenes de `assets/estudiantes/` en orden numérico, durante cinco segundos cada una. La secuencia se detiene en la última imagen.
+- Las fotos conservan sus proporciones y su tamaño original, reduciéndose solo cuando no caben en pantalla. El fondo utiliza la misma foto desenfocada. Arriba se mantienen tres iconos semitransparentes: anterior, siguiente y descargar la imagen visible. Las flechas del teclado también permiten navegar; cada cambio reinicia los cinco segundos. La navegación manual permite volver del final al inicio.
 - Con movimiento reducido se omiten el giro y las transiciones largas.
 
 ## Archivos activos
 
-`index.html`, `pergamino.html`, dos hojas CSS, un archivo JavaScript, seis imágenes y una pista de audio. Las versiones anteriores, los recursos de Valeria y las imágenes de caja que ya no se usan se retiraron del sitio.
+`index.html`, `pergamino.html`, dos hojas CSS, dos archivos JavaScript, las imágenes de caja, pergamino, grupo y estudiantes, y una pista de audio. Las versiones anteriores, los recursos de Valeria y las imágenes de caja que ya no se usan se retiraron del sitio.
 
 Para cambiar la imagen que sale de la caja, sustituye `assets/imagenes/caja/invitacion-genial-9x16.png`. Para cambiar el contenido final, sustituye `assets/imagenes/pergamino/volante-promocion.png` y actualiza su texto alternativo en `pergamino.html`.
 
